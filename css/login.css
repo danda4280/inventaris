@@ -1,0 +1,108 @@
+/* Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Body */
+body {
+  height: 100vh;
+  background: linear-gradient(135deg, #1e88e5, #90caf9);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #333;
+}
+
+/* Kotak login */
+.login-box {
+  background-color: #ffffff;
+  padding: 40px 50px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  width: 340px;
+  text-align: center;
+}
+
+/* Judul */
+.login-box h2 {
+  color: #1e88e5;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+/* Input */
+.login-box input {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #bbb;
+  border-radius: 6px;
+  font-size: 15px;
+  transition: 0.3s;
+}
+
+/* Efek fokus */
+.login-box input:focus {
+  border-color: #1e88e5;
+  outline: none;
+  box-shadow: 0 0 6px rgba(30, 136, 229, 0.4);
+}
+
+/* Tombol */
+.login-box button {
+  width: 100%;
+  background-color: #1e88e5;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  padding: 12px;
+  margin-top: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.login-box button:hover {
+  background-color: #0d47a1;
+  transform: scale(1.02);
+}
+
+/* Tambahan efek hover */
+.login-box input:hover {
+  border-color: #64b5f6;
+}
+
+/* Responsif untuk HP */
+@media (max-width: 480px) {
+  .login-box {
+    width: 90%;
+    padding: 30px;
+  }
+}
+
+/* Secondary link/button used to switch between Login and Register pages */
+.switch-btn{
+  display:inline-block;
+  width:100%;
+  margin-top:12px;
+  padding:10px 12px;
+  border-radius:6px;
+  text-align:center;
+  text-decoration:none;
+  color:#1e88e5;
+  background:transparent;
+  border:2px solid rgba(30,136,229,0.12);
+  font-weight:700;
+}
+.switch-btn:hover{background:rgba(30,136,229,0.06)}
+
+/* small message boxes for register page (success/error) */
+.msg { width:100%; padding:10px; border-radius:6px; margin-bottom:12px; }
+.msg.error{ background:#ffeceb; color:#b71c1c; border:1px solid #f5c6cb }
+.msg.success{ background:#e6ffef; color:#064e3b; border:1px solid #bbf7d0 }

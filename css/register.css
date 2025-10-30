@@ -1,0 +1,48 @@
+/* Styles for register.php moved from inline <style> to this file */
+.register-box {
+  max-width: 400px;
+  margin: 60px auto;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 6px 32px rgba(0,0,0,0.12);
+  padding: 32px 28px;
+}
+.register-box h2 {
+  text-align: center;
+  margin-bottom: 22px;
+  color: #0f172a;
+}
+.register-box label {
+  display: block;
+  margin-bottom: 6px;
+  color: #0f172a;
+  font-weight: 500;
+}
+.register-box input[type=text], .register-box input[type=password] {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 16px;
+  border-radius: 6px;
+  border: 1px solid #cbd5e1;
+  background: #f8fafc;
+}
+.register-box button {
+  width: 100%;
+  padding: 10px;
+  background: #06b6d4;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background .15s;
+}
+.register-box button:hover { background: #0891b2; }
+
+/* backup for legacy message classes (if used) */
+.register-box .error { background: #fee2e2; color: #b91c1c; padding: 10px; border-radius: 6px; margin-bottom: 14px; text-align: center; }
+.register-box .success { background: #d1fae5; color: #065f46; padding: 10px; border-radius: 6px; margin-bottom: 14px; text-align: center; }
+
+.register-box .login-link { display: block; text-align: center; margin-top: 18px; color: #0ea5e9; text-decoration: none; }
+.register-box .login-link:hover { text-decoration: underline; }
